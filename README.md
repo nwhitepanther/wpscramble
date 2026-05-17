@@ -6,7 +6,7 @@ WP SCRAMBLE is a simple and lightweight tool designed to obfuscate text using Cy
 
 1. Clone the repository:
    ```bash
-   git clone github.com/nwhitepanther/wpscramble
+   git clone https://github.com/nwhitepanther/wpscramble
    cd wpscramble
    ```
 2. Make the launcher executable:
